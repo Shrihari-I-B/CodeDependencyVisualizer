@@ -13,14 +13,19 @@ A beautiful, professional desktop developer tool built with core Java Swing. It 
 * **Zero Dependencies**: Built entirely using just `java.awt`, `javax.swing`, and standard `java.util`!
 
 ## 🚀 How to Run
+
+### Option 1: Double-Click the Executable
+Download the `CodeDependencyVisualizer.jar` from the **Releases** page on GitHub, and simply double-click it to run! You must have a Java Runtime Environment (JRE) installed on your system.
+
+### Option 2: Compile & Run from Source
 Since this project uses zero external dependencies, you can compile and run it instantly with your standard JDK.
 
-### 1. Compile
+**1. Compile**
 ```bash
 javac -d out -sourcepath src src/com/depviz/Main.java src/com/depviz/**/*.java
 ```
 
-### 2. Run
+**2. Run**
 ```bash
 java -cp out com.depviz.Main
 ```
