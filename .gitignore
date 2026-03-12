@@ -1,0 +1,22 @@
+# Compiled class file
+*.class
+out/
+/out/
+
+# Log file
+*.log
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Folder config file
+Desktop.ini
+
+# Mac hidden files
+.DS_Store
+
+# IDEs
+.idea/
+*.iml
+.vscode/
